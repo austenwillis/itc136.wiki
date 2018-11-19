@@ -1,0 +1,2 @@
+The GNU license says the program is free to modify and share for all users.
+However, if you do use and or modify it you most allow others to freely do the same and you must make them aware of these rights. Developers that use this software must also mark any modifications as changed so that any issues are not attributed to previous authors. This GPL prohibits devices from block access to modification or installs of the software. Lastly, patents cannot be issued for the program because the would make it not free.
